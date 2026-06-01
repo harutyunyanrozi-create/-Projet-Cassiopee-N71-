@@ -224,4 +224,6 @@ CONTAMINATION_RATES = [0.0, 0.5, 1.0]    # moins de points sur la courbe
 - **LBRM** : Taleb et al. — score inspiré du ratio loss cible / loss référence
   pour la détection de biais dans les modèles d'apprentissage automatique.
 
+- **PhysioNet 2012** : Silva I, Moody G, Scott DJ, Celi LA, Mark RG. Predicting In-Hospital Mortality of ICU Patients: The PhysioNet/Computing in Cardiology Challenge 2012. Comput Cardiol (2010). 2012;39:245-248. PMID: 24678516; PMCID: PMC3965265.
+
 ---
