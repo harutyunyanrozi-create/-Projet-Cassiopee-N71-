@@ -1,7 +1,15 @@
 # Détection d'empoisonnement de données dans un pipeline d'imputation ECG
 
 ## Présentation du projet
+Projet de recherche sur les attaques de confidentialité contre SAITS entraîné sur ECG.
 
+##Trois protocoles
+### 1. Détection d'empoisonnement (Marie Duvigneaud)
+- **Script** : `benchmark_poisoning_v6.py`
+### 2. Attribute Inference (Rozi)
+- **Notebook** : `04_attribute_inference_attack.ipynb`
+### 3. Membership Inference (Rozi)
+- **Notebook** : `05_membership_inference_attack.ipynb`
 Ce projet s'inscrit dans le cadre du projet Cassiopée (ISEP).
 L'objectif est de détecter si un modèle d'imputation de signaux ECG a été
 **empoisonné** : c'est-à-dire entraîné sur des données pathologiques alors
@@ -62,6 +70,9 @@ scikit-learn>=1.2
 torch>=2.0
 wfdb>=4.1
 pypots>=0.5
+imbalanced-learn>=0.11.0  # SMOTE
+scipy>=1.9
+
 ```
 
 > **Note PyPOTS** : la bibliothèque PyPOTS inclut SAITS et d'autres modèles
